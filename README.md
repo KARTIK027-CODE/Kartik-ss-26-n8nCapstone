@@ -43,4 +43,4 @@ This project designs an automation platform using n8n that improves customer rel
 - AI/LLM integration for lead scoring and content generation
 
 ## Author
-Kartik Rajendra Choudhary — BTech CSE (AI & ML), Parul University
+Kartik Rajendra  — BTech CSE (AI & ML), Parul University
